@@ -1,0 +1,4 @@
+interface:
+  display_name: "hxy:git:pr"
+  short_description: "按已有授权完成提交推送、创建或复用 PR，跟进 CI 并按要求转正式"
+  default_prompt: "使用 $hxy:git:pr 完成这批改动的 PR 交付，跟进 CI，并在通过后转为正式 PR。"

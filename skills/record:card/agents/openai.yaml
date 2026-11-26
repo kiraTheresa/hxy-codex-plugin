@@ -1,0 +1,3 @@
+interface:
+  display_name: "hxy:record:card"
+  short_description: "根据用户提供的想法、经验、个人反思或术语，整理、追加或调整 HXYworkdir/Card.md 的格式。"

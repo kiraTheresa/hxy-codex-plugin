@@ -1,0 +1,3 @@
+interface:
+  display_name: "hxy:t3x:boss"
+  short_description: "自动推进边界清楚的 T3X 前后端任务，自验结果与架构后记流水"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "hxy:git:cleanup"
+  short_description: "清理失效工作树登记与已合入的本地分支"
+  default_prompt: "使用 $hxy:git:cleanup 清理当前仓库的失效工作树和已合入的实验分支。"

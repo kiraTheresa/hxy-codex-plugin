@@ -1,0 +1,4 @@
+interface:
+  display_name: "hxy:git:issue"
+  short_description: "按当前仓库模板整理事实、范围和验收条件，准备或提交英文 Issue"
+  default_prompt: "使用 $hxy:git:issue 把这个问题整理为英文 Issue，先给我确认内容。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "hxy:record:weekly"
+  short_description: "根据已有记录按日期整理工作报告，适配人事阅读和用户提供的模板"
+  default_prompt: "使用 $hxy:record:weekly 根据已有记录整理上周工作报告；有模板时沿用，未指定格式且没有模板时返回可复制正文。"

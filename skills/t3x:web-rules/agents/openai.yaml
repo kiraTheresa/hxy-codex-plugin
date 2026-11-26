@@ -1,0 +1,3 @@
+interface:
+  display_name: "hxy:t3x:web-rules"
+  short_description: "提炼和回写 T3X WebUI 已确认的公共规则。"

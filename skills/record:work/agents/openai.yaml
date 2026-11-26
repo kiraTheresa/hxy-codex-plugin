@@ -1,0 +1,5 @@
+interface:
+  display_name: "hxy:record:work"
+  short_description: "主动调用时向指定 PLAN.md 追加简短成果记录，不改计划"
+policy:
+  allow_implicit_invocation: false

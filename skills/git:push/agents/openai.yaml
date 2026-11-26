@@ -1,0 +1,4 @@
+interface:
+  display_name: "hxy:git:push"
+  short_description: "检查本次改动并修复明确的小问题，验证和保存修复后按已有授权推送"
+  default_prompt: "使用 $hxy:git:push 检查本次改动，修复明确的规范问题和小 bug，做必要验证并提交修复，然后推送到已确定的目标远端。"

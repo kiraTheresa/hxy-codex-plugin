@@ -1,0 +1,4 @@
+interface:
+  display_name: "hxy:git:commit"
+  short_description: "轻量核对本次改动，整理提交边界并保存为清楚的本地 Commit"
+  default_prompt: "使用 $hxy:git:commit 整理并提交本次本地工作。"
