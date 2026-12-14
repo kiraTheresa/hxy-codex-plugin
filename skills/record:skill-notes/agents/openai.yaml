@@ -1,0 +1,5 @@
+interface:
+  display_name: "hxy:record:skill-notes"
+  short_description: "一页个人设计笔记，聊聊什么值得写成规则，什么留给 AI 发挥。"
+policy:
+  allow_implicit_invocation: false
