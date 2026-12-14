@@ -1,6 +1,6 @@
 {
   "name": "hxy",
-  "version": "3.0.0",
+  "version": "3.0.1",
   "description": "HXY 的个人技能：Git 提交、检查修复后推送、Issue、PR、工作记录、工作报告与 T3X 任务交付与 WebUI 规则回写。",
   "author": {
     "name": "HXY"
