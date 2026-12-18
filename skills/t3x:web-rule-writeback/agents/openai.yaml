@@ -1,0 +1,3 @@
+interface:
+  display_name: "hxy:t3x:web-rule-writeback"
+  short_description: "将已确认的 T3X 前端公共规则回写到维护文档。"
