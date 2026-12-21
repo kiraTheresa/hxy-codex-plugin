@@ -1,0 +1,3 @@
+interface:
+  display_name: "hxy:record:task-list"
+  short_description: "按工作背景整理个人任务清单，保留手记，随时找回上次停下的位置。"
