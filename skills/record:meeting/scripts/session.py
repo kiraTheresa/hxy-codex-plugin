@@ -10,7 +10,6 @@ from datetime import datetime
 
 ROOT = Path("/Users/wangyaxin/Desktop/HXYworkdir/会议纪要")
 LOG = "实时笔记.md"
-FINAL = "会议纪要.md"
 STEPS = {
     "note": {"记录中": "记录中"},
     "pause": {"记录中": "已暂停"},
@@ -45,6 +44,17 @@ def start(title):
         (folder / '.state').write_text('记录中', encoding='utf-8')
         return folder
     raise SystemExit("无法分配新目录")
+
+
+def minutes_name(folder):
+    # A pre-update finish may have published its file before recording completion.
+    if (folder / "会议纪要.md").exists():
+        return "会议纪要.md"
+    try:
+        started = datetime.strptime(folder.name[:17], "%Y-%m-%d %H%M%S")
+    except ValueError:
+        sys.exit("目录缺少记录开始时间，请核对本场会议目录")
+    return started.strftime("%Y-%m-%d %H时%M分的会议纪要.md")
 
 
 def publish(folder, name, text, replace=False):
@@ -83,16 +93,16 @@ def run(action, target):
             sys.exit(f'{state}，无法执行 {action}')
         new = STEPS[action][state]
         if action == 'finish':
-            final = folder / FINAL
+            final = folder / minutes_name(folder)
             if not final.exists():
-                publish(folder, FINAL, body + '\n')
+                publish(folder, final.name, body + '\n')
             if final.read_text(encoding='utf-8') != body + '\n':
                 sys.exit('已有不同版本的会议纪要，未覆盖')
         label = new if action != 'note' else '记录'
         append(folder / LOG, f"\n## {now():%Y-%m-%d %H:%M:%S} · {label}\n" + (f"\n{body}\n" if action == 'note' else ''))
         if state != new:
             publish(folder, '.state', new, replace=True)
-        print(new, folder / (FINAL if action == 'finish' else LOG))
+        print(new, final if action == 'finish' else folder / LOG)
 
 
 if __name__ == '__main__':

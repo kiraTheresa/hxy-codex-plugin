@@ -1,4 +1,4 @@
 interface:
   display_name: "hxy:record:meeting"
-  short_description: "跟进腾讯会议逐字稿和共享画面，持续保存笔记，散会后整理决策与待办"
-  default_prompt: "用 $hxy:record:meeting 开始记录这场腾讯会议，关注共享画面，散会后整理会议纪要。"
+  short_description: "跟进腾讯会议发言与共享画面，过滤无效需求，按条目简报待办、决定与有用方向"
+  default_prompt: "用 $hxy:record:meeting 开始记录这场腾讯会议，关注共享画面，散会后用精简列表整理有效待办、决定和值得保留的方向。"
