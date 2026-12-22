@@ -1,6 +1,6 @@
 {
   "name": "hxy",
-  "version": "3.2.2",
+  "version": "3.3.1",
   "description": "HXY 的个人技能涵盖 Git 提交、检查修复后推送、Issue、PR、个人任务清单、工作记录、会议纪要、工作报告、T3X 任务交付与 WebUI 规则回写。",
   "author": {
     "name": "HXY"
@@ -8,8 +8,8 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "HXY",
-    "shortDescription": "Git、任务清单、工作记录与报告、会议纪要、T3X 交付",
-    "longDescription": "技能按 hxy:git:*、hxy:record:* 和 hxy:t3x:* 三组命名。Push 检查并修复本次范围内的小问题后按已有授权推送，PR 连续完成提交推送、创建或复用、CI 跟进及按要求转正式。会议纪要可跟进腾讯会议发言与共享画面，持续保存笔记，散会后整理决策和待办。个人任务清单按工作背景分组，保留手记和进度。工作记录、工作报告、T3X 任务交付与 WebUI 规则回写各自独立。工作记录仅在主动调用时执行。",
+    "shortDescription": "Git、任务清单、工作记录与报告、会议纪要、界面审稿、T3X 交付",
+    "longDescription": "hxy:design-review 以用户任务为依据，独立审阅界面与改稿。其他技能按 hxy:git:*、hxy:record:* 和 hxy:t3x:* 分组。Push 检查并修复本次范围内的小问题后按已有授权推送，PR 连续完成提交推送、创建或复用、CI 跟进及按要求转正式。会议纪要可跟进腾讯会议发言与共享画面，持续保存笔记，散会后整理决策和待办。个人任务清单按工作背景分组，保留手记和进度。工作记录、工作报告、T3X 任务交付与 WebUI 规则回写各自独立。工作记录仅在主动调用时执行。",
     "developerName": "HXY",
     "category": "Developer Tools",
     "capabilities": [],

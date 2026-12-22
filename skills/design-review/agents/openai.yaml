@@ -1,0 +1,4 @@
+interface:
+  display_name: "hxy:design-review"
+  short_description: "在交付前独立审阅真实界面，发现未被指出的设计问题并验证改动效果"
+  default_prompt: "用 $hxy:design-review 从用户任务出发审阅这个界面，指出最值得修的地方。"
